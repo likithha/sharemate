@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results - ShareMate</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    
+    <header>
+        <a href="index.html" class="logo">ShareMate</a>
+        
+        <form action="search.html" method="get" class="search-header-form">
+            <div class="search-header">
+                <span class="search-icon"><i class="fas fa-search"></i></span>
+                <input type="text" placeholder="Search resources..." name="q">
+                <button type="submit" style="display: none;"></button>
+            </div>
+        </form>
+        
+        <nav>
+            <a href="login.html">Login</a>
+            <a href="login.html" class="btn-signup">Sign Up</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Search Results for "Arduino"</h2>
+        
+        <div class="resource-grid">
+            
+            <div class="resource-card">
+                <img src="Arduino.jpg" alt="Arduino Uno">
+                <div class="card-content">
+                    <h3 class="card-title">Arduino Uno (Used)</h3>
+                    <p class="card-owner">Rain-I S.</p>
+                    <div class="card-price">₹250</div>
+                    <a href="details-arduino.html" class="btn btn-tertiary">View Details</a>
+                </div>
+            </div>
+
+            <div class="resource-card">
+                <img src="cable.jpg" alt="Arduino Nano + USB Cable">
+                <div class="card-content">
+                    <h3 class="card-title">Arduino Nano + USB Cable</h3>
+                    <p class="card-owner">Atiun P.</p>
+                    <div class="card-price">₹300</div>
+                    <a href="details-cable.html" class="btn btn-tertiary">View Details</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="chatbot-icon"><i class="fas fa-robot"></i></div>
+
+</body>
+</html>

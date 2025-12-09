@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShareMate - Share & Discover Study Resources</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    
+    <header>
+        <a href="index.html" class="logo">ShareMate</a>
+        
+        <form action="search.html" method="get" class="search-header-form">
+            <div class="search-header">
+                <span class="search-icon"><i class="fas fa-search"></i></span>
+                <input type="text" placeholder="Search resources..." name="q">
+                <button type="submit" style="display: none;"></button>
+            </div>
+        </form>
+        
+        <nav>
+            <a href="login.html">Login</a>
+            <a href="login.html" class="btn-signup">Sign Up</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Share & Discover Study Resources</h1>
+        <p>Notes, reports, guides, and even spare components — all in one place. Made by students, for students.</p>
+        <div class="hero-buttons">
+            <a href="post.html" class="btn btn-primary">Get Started</a>
+            <a href="post.html" class="btn btn-secondary">Upload Resource</a>
+        </div>
+    </div>
+
+    <div class="feature-cards">
+        <div class="feature-card upload">
+            <div class="icon-circle"></div>
+            <h3>Upload Resource</h3>
+            <p>Share your notes, reports, or guides</p>
+            <a href="post.html" class="btn btn-secondary">Upload Now</a>
+        </div>
+
+        <div class="feature-card notes">
+            <div class="icon-circle"></div>
+            <h3>Browse Notes</h3>
+            <p>Find study materials from fellow students</p>
+            <a href="index.html" class="btn btn-secondary">Explore Notes</a>
+        </div>
+
+        <div class="feature-card parts">
+            <div class="icon-circle"></div>
+            <h3>Find Parts & Tools</h3>
+            <p>Source spare components or tools you need</p>
+            <a href="index.html" class="btn btn-secondary">Browse Items</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>Featured Resources</h2>
+        <div class="resource-grid">
+            
+            <div class="resource-card">
+                <img src="Arduino.jpg" alt="Arduino Uno">
+                <div class="card-content">
+                    <h3 class="card-title">Arduino Uno (Used)</h3>
+                    <p class="card-owner">Rain-I S.</p>
+                    <div class="card-price">₹250</div>
+                    <a href="details-arduino.html" class="btn btn-tertiary">View Details</a>
+                </div>
+            </div>
+
+            <div class="resource-card">
+                <img src="resistor.jpg" alt="Resistor Pack">
+                <div class="card-content">
+                    <h3 class="card-title">Assorted Resistor Pack</h3>
+                    <p class="card-owner">Neha K.</p>
+                    <div class="card-price">₹200</div>
+                    <a href="details-resistor.html" class="btn btn-tertiary">View Details</a>
+                </div>
+            </div>
+
+            <div class="resource-card">
+                <img src="cable.jpg" alt="Arduino Nano + USB Cable">
+                <div class="card-content">
+                    <h3 class="card-title">Arduino Nano + USB Cable</h3>
+                    <p class="card-owner">Atiun P.</p>
+                    <div class="card-price">₹300</div>
+                    <a href="details-cable.html" class="btn btn-tertiary">View Details</a>
+                </div>
+            </div>
+
+            <div class="resource-card">
+                <img src="breadboard.jpg" alt="Breadboard + Jumper Wires">
+                <div class="card-content">
+                    <h3 class="card-title">Breadboard + Jumper Wires</h3>
+                    <p class="card-owner">Simran L.</p>
+                    <div classs="card-price">₹230</div>
+                    <a href="details-breadboard.html" class="btn btn-tertiary">View Details</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 ShareMate. All rights reserved.
+    </footer>
+
+    <div class="chatbot-icon"><i class="fas fa-robot"></i></div>
+
+</body>
+</html>
